@@ -1,4 +1,4 @@
-# course-selling-api
+# course-selling-assignment-tests-solution
 
 To install dependencies:
 
@@ -12,4 +12,6 @@ To run:
 bun run index.ts
 ```
 
-This project was created using `bun init` in bun v1.3.9. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+## This repository contains Solution of the course-selling-API tests
+
+### Tests are written https://github.com/100xdevs-bootcamp-1/course-selling-assignment-tests 
